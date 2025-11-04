@@ -1,0 +1,131 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+h1, .categoria-titulo {
+    text-align: center;
+    color: #2c3e50;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+    margin-top: 40px;
+}
+
+#carrinho-link {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #3498db;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: background-color 0.3s ease;
+}
+
+#carrinho-link:hover {
+    background-color: #2980b9;
+}
+
+#recomendacoes {
+    background-color: #ecf0f1;
+    padding: 20px;
+    margin-top: 40px;
+    border-radius: 8px;
+    border: 1px solid #bdc3c7;
+}
+
+#recomendacoes h2 {
+    text-align: center;
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+#recomendacoes-content ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+#recomendacoes-content li {
+    background-color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.produtos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.produto {
+    border: 1px solid #ddd;
+    padding: 20px;
+    text-align: center;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.view-produto {
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #34495e;
+    margin-bottom: 10px;
+}
+
+.view-produto:hover {
+    color: #3498db;
+}
+
+.produto-descricao {
+    font-size: 0.9em;
+    color: #7f8c8d;
+    flex-grow: 1;
+    margin-bottom: 15px;
+}
+
+button, .button {
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+}
+
+button:hover, .button:hover {
+    background-color: #27ae60;
+}
+
+#esvaziar-carrinho {
+    background-color: #e74c3c;
+}
+#esvaziar-carrinho:hover {
+    background-color: #c0392b;
+}
+
+#finalizar-compra {
+    background-color: #3498db;
+}
+#finalizar-compra:hover {
+    background-color: #2980b9;
+}
